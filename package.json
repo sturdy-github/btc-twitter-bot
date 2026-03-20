@@ -1,0 +1,20 @@
+{
+  "name": "btc-twitter-bot",
+  "version": "1.0.0",
+  "description": "Daily Bitcoin update Twitter bot powered by Claude AI",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js",
+    "test": "RUN_ON_START=true node bot.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "node-cron": "^3.0.3",
+    "node-fetch": "^3.3.2",
+    "twitter-api-v2": "^1.17.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
